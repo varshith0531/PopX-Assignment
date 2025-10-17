@@ -1,0 +1,103 @@
+.welcome-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.circles-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+}
+
+.circle-item {
+  position: absolute;
+}
+
+.circle-6 {
+  top: 15%;
+  left: 30%;
+}
+
+.circle-1 {
+  top: 30%;
+  left: 40%;
+}
+
+.circle-2 {
+  top: 40%;
+  left: 45%;
+}
+
+.circle-3 {
+  top: 50%;
+  left: 50%;
+}
+
+.circle-4 {
+  top: 60%;
+  left: 60%;
+}
+
+.circle-5 {
+  top: 70%;
+  left: 70%;
+}
+
+.welcome-content {
+  margin-top: auto;
+  padding: 20px;
+}
+
+.welcome-content h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.welcome-content p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.create-button {
+  background-color: #6C25FF;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.login-button {
+  background-color: #E9E0FF;
+  color: #6C25FF;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
